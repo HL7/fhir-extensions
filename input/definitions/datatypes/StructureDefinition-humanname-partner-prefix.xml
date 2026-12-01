@@ -29,7 +29,7 @@
       <value value="http://www.hl7.org/Special/committees/fiwg"/>
     </telecom>
   </contact>
-  <description value="The prefix portion (e.g. voorvoegsel) of the family name that is derived from the person's partner's surname, as distinguished from any portion that is derived from the surname of the person's own."/>
+  <description value="**The family-name particle associated with the part of a composed family name derived from the person’s partner.**&#xA;&#xA;This extension identifies the particle of the partner-derived family-name component. See [humanname-own-prefix](./StructureDefinition-humanname-own-prefix.html) for the definition and examples of a family-name particle, such as Dutch *voorvoegsel*, German *Vorsatzwort*, and French *particule*.&#xA;&#xA;For example, in the composed family name **&quot;Jansen van den Heuvel&quot;**, where &quot;Jansen&quot; is the person’s own family name and &quot;van den Heuvel&quot; is derived from their partner, **&quot;van den&quot;** is the partner family-name particle and **&quot;Heuvel&quot;** is the corresponding partner family-name component.&#xA;&#xA;Both family names may themselves contain a particle. For example, in **&quot;de Vries van den Heuvel&quot;**, **&quot;de&quot;** is the particle of the person’s own family name &quot;de Vries&quot;, while **&quot;van den&quot;** is the particle of the partner-derived family name &quot;van den Heuvel&quot;. The latter is represented using this extension.&#xA;&#xA;Keeping these components identifiable preserves the structure and provenance of the composed family name without prescribing how the name is displayed or sorted."/>
   <fhirVersion value="5.0.0"/>
   <mapping>
     <identity value="v2"/>
@@ -53,9 +53,8 @@
   <differential>
     <element id="Extension">
       <path value="Extension"/>
-      <short value="Voorvoegsel derived from person's partner's surname"/>
-      <definition value="The prefix portion (e.g. voorvoegsel) of the family name that is derived from the person's partner's surname, as distinguished from any portion that is derived from the surname of the person's own."/>
-      <comment value="An example of a voorvoegsel is the &quot;van&quot; in &quot;Ludwig van Beethoven&quot;. Since the voorvoegsel doesn't sort completely alphabetically, it is reasonable to identify it as a separate sub-component."/>
+      <short value="Family-name particle from partner's surname"/>
+      <definition value="**The family-name particle associated with the part of a composed family name derived from the person’s partner.**&#xA;&#xA;This extension identifies the particle of the partner-derived family-name component. See [humanname-own-prefix](./StructureDefinition-humanname-own-prefix.html) for the definition and examples of a family-name particle, such as Dutch *voorvoegsel*, German *Vorsatzwort*, and French *particule*.&#xA;&#xA;For example, in the composed family name **&quot;Jansen van den Heuvel&quot;**, where &quot;Jansen&quot; is the person’s own family name and &quot;van den Heuvel&quot; is derived from their partner, **&quot;van den&quot;** is the partner family-name particle and **&quot;Heuvel&quot;** is the corresponding partner family-name component.&#xA;&#xA;Both family names may themselves contain a particle. For example, in **&quot;de Vries van den Heuvel&quot;**, **&quot;de&quot;** is the particle of the person’s own family name &quot;de Vries&quot;, while **&quot;van den&quot;** is the particle of the partner-derived family name &quot;van den Heuvel&quot;. The latter is represented using this extension.&#xA;&#xA;Keeping these components identifiable preserves the structure and provenance of the composed family name without prescribing how the name is displayed or sorted."/>
       <min value="0"/>
       <max value="1"/>
       <mapping>

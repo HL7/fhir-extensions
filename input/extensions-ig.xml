@@ -45,6 +45,22 @@
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-link-dependency">
       <valueCode value="hl7.fhir.uv.tools#current"/>
     </extension>
+    <resource>
+      <reference>
+        <reference value="Patient/humanname-partner-prefix-example"/>
+      </reference>
+      <name value="Partner family-name particle example"/>
+      <description value="A Patient with a particle in the partner-derived part of a composed family name."/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <reference>
+        <reference value="Patient/humanname-both-prefixes-example"/>
+      </reference>
+      <name value="Own and partner family-name particles example"/>
+      <description value="A Patient with particles in both parts of a composed family name."/>
+      <exampleBoolean value="true"/>
+    </resource>
     <page>
       <extension url="http://hl7.org/fhir/StructureDefinition/structuredefinition-standards-status">
         <valueCode value="informative"/>

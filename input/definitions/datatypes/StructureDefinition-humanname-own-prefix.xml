@@ -29,7 +29,7 @@
       <value value="http://www.hl7.org/Special/committees/fiwg"/>
     </telecom>
   </contact>
-  <description value="The prefix portion (e.g. voorvoegsel) of the family name that is derived from the person's own surname, as distinguished from any portion that is derived from the surname of the person's partner or spouse."/>
+  <description value="**A particle that forms part of a family name and can be distinguished from the remainder of the family name.**&#xA;&#xA;A family-name particle may be known, for example, as a Dutch *voorvoegsel*, German *Vorsatzwort*, or French *particule*. In “van den Heuvel”, “van den” is such a particle; in “von Humboldt”, “von”; and in “de Gaulle”, “de”. Comparable particles occur in other naming traditions, such as Spanish “de” (“de Soto”), Portuguese “da” (“da Silva”), Italian “di” (“di Capua”), and Scandinavian “af” (“af Morgenstierne”). Keeping the particle identifiable as a distinct component of the family name preserves the structure of the name and allows systems to apply language-, jurisdiction-, or context-specific rules for presentation and sorting."/>
   <fhirVersion value="5.0.0"/>
   <mapping>
     <identity value="v2"/>
@@ -53,9 +53,9 @@
   <differential>
     <element id="Extension">
       <path value="Extension"/>
-      <short value="Voorvoegsel derived from person's own surname"/>
-      <definition value="The prefix portion (e.g. voorvoegsel) of the family name that is derived from the person's own surname, as distinguished from any portion that is derived from the surname of the person's partner or spouse."/>
-      <comment value="An example of a voorvoegsel is the &quot;van&quot; in &quot;Ludwig van Beethoven&quot;. Since the voorvoegsel doesn't sort completely alphabetically, it is reasonable to specify it as a separate sub-component."/>
+      <short value="Family-name particle from person's own surname"/>
+      <definition value="**A particle that forms part of a family name and can be distinguished from the remainder of the family name.**&#xA;&#xA;A family-name particle may be known, for example, as a Dutch *voorvoegsel*, German *Vorsatzwort*, or French *particule*. In “van den Heuvel”, “van den” is such a particle; in “von Humboldt”, “von”; and in “de Gaulle”, “de”. Comparable particles occur in other naming traditions, such as Spanish “de” (“de Soto”), Portuguese “da” (“da Silva”), Italian “di” (“di Capua”), and Scandinavian “af” (“af Morgenstierne”). Keeping the particle identifiable as a distinct component of the family name preserves the structure of the name and allows systems to apply language-, jurisdiction-, or context-specific rules for presentation and sorting."/>
+      <comment value="For example, in a composed family name, this identifies a particle such as Dutch &quot;van&quot; or German &quot;von&quot; as belonging to the person's own surname, rather than to a partner's surname. Keeping it separate can preserve the name's composition and support appropriate display and sorting."/>
       <min value="0"/>
       <max value="1"/>
       <mapping>
