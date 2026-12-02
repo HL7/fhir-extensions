@@ -16,3 +16,5 @@ output/
 
 
 core-dup-template/content/assets/js/.index.db
+*.bat
+*.sh
