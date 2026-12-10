@@ -33,6 +33,7 @@
     <type value="element"/>
     <expression value="Element"/>
   </context>
+  <contextInvariant value="%resource.extension.where(url = 'http://hl7.org/fhir/StructureDefinition/element-securityLabel').empty()"/>
   <contextInvariant value="%resource.meta.security.where(system='http://terminology.hl7.org/CodeSystem/v3-ActCode' and code='PROCESSINLINELABEL').exists()"/>
   <type value="Extension"/>
   <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Extension"/>
