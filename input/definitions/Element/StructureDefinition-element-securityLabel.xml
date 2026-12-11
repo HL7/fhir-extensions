@@ -25,7 +25,7 @@
       <value value="http://www.hl7.org/Special/committees/secure"/>
     </telecom>
   </contact>
-  <description value="An element-specific security label appearing inline within the element. When this extension is used on an element in a Resource, it is indicated by that Resource &quot;meta.security&quot; element holding the code &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode#PROCESSINLINELABEL&quot;.&#xD;&#xD;This is a new and duplicate of the &quot;extension-inline-sec-label&quot; defined in FHIR Data Segmentation for Privacy (DS4P) version 1.0.0, and thus during overlap time both extensions may be used."/>
+  <description value="An element-specific security label appearing inline within the element. This extension can be used on any element including extensions within elements, but SHALL NOT be used in the root extension of a Resource as any security label applying to the whole resource is indicated in the .meta.security element. When this extension is used on an element in a Resource, it SHALL be indicated by that Resource &quot;meta.security&quot; element holding the code &quot;http://terminology.hl7.org/CodeSystem/v3-ActCode#PROCESSINLINELABEL&quot;.&#xD;&#xD; This is a new and duplicate of the &quot;extension-inline-sec-label&quot; defined in FHIR Data Segmentation for Privacy (DS4P) version 1.0.0, and thus during overlap time both extensions may be used."/>
   <fhirVersion value="5.0.0"/>
   <kind value="complex-type"/>
   <abstract value="false"/>
@@ -33,6 +33,7 @@
     <type value="element"/>
     <expression value="Element"/>
   </context>
+  <contextInvariant value="%resource.extension.where(url = 'http://hl7.org/fhir/StructureDefinition/element-securityLabel').empty()"/>
   <contextInvariant value="%resource.meta.security.where(system='http://terminology.hl7.org/CodeSystem/v3-ActCode' and code='PROCESSINLINELABEL').exists()"/>
   <type value="Extension"/>
   <baseDefinition value="http://hl7.org/fhir/StructureDefinition/Extension"/>
